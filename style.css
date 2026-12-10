@@ -601,8 +601,9 @@ footer {
   border: 1px solid var(--gold);
   width: 100%;
   max-width: 450px;
+  max-height: 90vh;
+  overflow-y: auto;
   border-radius: 22px;
-  overflow: hidden;
   box-shadow: var(--shadow-deep);
 }
 
