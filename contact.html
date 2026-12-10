@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enquire &amp; Contact | Essence Salon &amp; Spa Durban North</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">Essence <span>Salon &amp; Spa</span></a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        onclick="toggleMenu()"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" onclick="closeMenu()">Home</a>
+        <a href="treatments.html" onclick="closeMenu()">Services &amp; Packages</a>
+        <a href="contact.html" class="active" onclick="closeMenu()">Enquire &amp; Contact</a>
+        <button
+          type="button"
+          class="btn btn-primary btn-sm"
+          onclick="closeMenu(); openBooking('Precision Haircut & Blow-Dry (R320)')"
+        >
+          Book Now
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="pill-tag">Durban North • Unisex Salon &amp; Spa</span>
+        <h1>Enquire, Book or Ask a Question</h1>
+        <p class="lead-text">
+          Have a question about hair treatments, brow threading, waxing, couples packages, or gift vouchers? Send us a message below or chat directly on WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <!-- Enquiry Form Section -->
+    <section id="inquiry-section">
+      <div class="container">
+        <div class="query-card">
+          <form id="pageQueryForm" onsubmit="submitPageQuery(event)">
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="pageName">Your Name</label>
+                <input type="text" id="pageName" placeholder="Full name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="pageEmail">Email Address</label>
+                <input type="email" id="pageEmail" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="pagePhone">WhatsApp Number</label>
+                <input type="tel" id="pagePhone" placeholder="e.g. 067 290 1090" required />
+              </div>
+
+              <div class="form-group">
+                <label for="pageTopic">What Would You Like to Enquire About?</label>
+                <select id="pageTopic">
+                  <option value="Haircut or Hair Treatment">Haircut or Hair Treatment</option>
+                  <option value="Facial, Brow Threading or Waxing">Facial, Brow Threading or Waxing</option>
+                  <option value="Manicure or Spa Pedicure">Manicure or Spa Pedicure</option>
+                  <option value="Massage or Couples Package">Massage or Couples Package</option>
+                  <option value="Gift Voucher">Gift Voucher</option>
+                  <option value="General Question" selected>General Question</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="pageMessage">Preferred Day, Time or Question</label>
+              <textarea
+                id="pageMessage"
+                rows="4"
+                placeholder="Tell us which treatments you are interested in, preferred date/time, or any questions..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="pageSubmitBtn">
+              Send Enquiry
+            </button>
+          </form>
+
+          <div class="success-box" id="pageSuccessState">
+            <span class="success-pill">Enquiry Sent • Ref #<span id="pageRefCode">ES2048</span></span>
+            <h4>Message Received</h4>
+            <p id="pageConfirmationText"></p>
+            <a id="pageWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+              Chat on WhatsApp Too
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Opening Hours -->
+    <section class="band-navy">
+      <div class="container">
+        <div class="grid-2">
+          <div class="info-card">
+            <span class="badge">Opening Hours</span>
+            <h3>Salon &amp; Spa Hours</h3>
+            <div class="hours-row"><span>Monday – Friday</span><strong>08:30 – 18:00</strong></div>
+            <div class="hours-row"><span>Saturday</span><strong>08:30 – 17:00</strong></div>
+            <div class="hours-row"><span>Sunday &amp; Public Holidays</span><strong>09:00 – 15:00</strong></div>
+          </div>
+
+          <div class="info-card">
+            <span class="badge">Durban North</span>
+            <h3>Direct Contact</h3>
+            <p style="margin-bottom: 18px;">
+              <strong>Area:</strong> Durban North, KwaZulu-Natal<br />
+              <strong>WhatsApp / Call:</strong> 067 290 1090<br />
+              <strong>Clientele:</strong> Unisex (Women, Men &amp; Couples)<br />
+              <strong>Parking:</strong> Secure off-street client parking
+            </p>
+            <div class="hero-actions">
+              <a
+                href="https://wa.me/27672901090?text=Hi!%20I%27d%20like%20to%20enquire%20about%20an%20appointment%20at%20Essence%20Salon%20%26%20Spa."
+                target="_blank"
+                rel="noopener"
+                class="btn btn-primary"
+              >
+                WhatsApp Reception
+              </a>
+              <a href="treatments.html" class="btn btn-outline">View Services</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Essence Massage &amp; Beauty Spa</p>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/27672901090?text=Hi!%20I%27d%20like%20to%20enquire%20about%20a%20salon%20or%20spa%20service."
+    target="_blank"
+    rel="noopener"
+    class="wa-float"
+  >
+    WhatsApp
+  </a>
+
+  <!-- Shared Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" onclick="handleBackdropClick(event)">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Book Appointment</h3>
+        <button type="button" class="close-btn" onclick="closeBooking()" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <form id="bookingForm" onsubmit="submitModalBooking(event)">
+          <div class="selected-box">
+            <span>Selected</span>
+            <strong id="modalTreatmentLabel">Precision Haircut &amp; Blow-Dry (R320)</strong>
+          </div>
+
+          <div class="form-group">
+            <label for="treatmentSelect">Choose Service or Package</label>
+            <select id="treatmentSelect" onchange="syncTreatmentSelect()">
+              <option value="Precision Haircut & Blow-Dry (R320)" selected>Precision Haircut &amp; Blow-Dry — R320</option>
+              <option value="Deep Keratin & Moisture Hair Treatment (R420)">Deep Keratin Hair Treatment — R420</option>
+              <option value="Eyebrow & Upper-Lip Threading / Waxing (R150)">Brow &amp; Upper-Lip Threading / Wax — R150</option>
+              <option value="Botanical Hydra-Glow Facial (60 min — R450)">Botanical Hydra-Glow Facial — R450</option>
+              <option value="Classic or Gel Manicure (45 min — R250)">Classic or Gel Manicure — R250</option>
+              <option value="Deluxe Spa Pedicure (60 min — R340)">Deluxe Spa Pedicure — R340</option>
+              <option value="Gel Manicure & Deluxe Spa Pedicure (R520)">Gel Mani &amp; Deluxe Pedi Combo — R520</option>
+              <option value="Swedish or Hot Stone Massage (60 min — R480)">Swedish Relaxation Massage — R480</option>
+              <option value="Hot Stone & Deep Tissue Massage (75 min — R590)">Hot Stone &amp; Deep Tissue — R590</option>
+              <option value="Crown & Brow Refresh Package (R790)">Crown &amp; Brow Refresh — R790</option>
+              <option value="Full Glam & Glow Combo Package (R890)">Full Glam &amp; Glow Package — R890</option>
+              <option value="Durban North Couples Spa Escape (R1,390)">Couples Spa Escape — R1,390</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="clientName">Full Name</label>
+            <input type="text" id="clientName" placeholder="Your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientEmail">Email Address</label>
+            <input type="email" id="clientEmail" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientPhone">WhatsApp Number</label>
+            <input type="tel" id="clientPhone" placeholder="e.g. 067 290 1090" required />
+          </div>
+
+          <div class="form-group">
+            <label for="preferredTime">Preferred Day &amp; Time</label>
+            <input type="text" id="preferredTime" placeholder="e.g. Saturday at 10:00 AM" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientMessage">Notes (Optional)</label>
+            <textarea id="clientMessage" rows="2" placeholder="Threading vs. waxing preference, hair length, or gift voucher..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="bookingSubmitBtn">
+            Send Booking Request
+          </button>
+        </form>
+
+        <div class="success-box" id="successState">
+          <span class="success-pill">Request Sent • Ref #<span id="refCode">ES1024</span></span>
+          <h4>Thank You!</h4>
+          <p id="confirmationText"></p>
+          <a id="waConfirmBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+            Confirm via WhatsApp Too
+          </a>
+          <button type="button" class="btn btn-outline btn-full" style="margin-top: 10px;" onclick="closeBooking()">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services &amp; Packages | Essence Salon &amp; Spa Durban North</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">Essence <span>Salon &amp; Spa</span></a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        onclick="toggleMenu()"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" onclick="closeMenu()">Home</a>
+        <a href="treatments.html" class="active" onclick="closeMenu()">Services &amp; Packages</a>
+        <a href="contact.html" onclick="closeMenu()">Enquire &amp; Contact</a>
+        <button
+          type="button"
+          class="btn btn-primary btn-sm"
+          onclick="closeMenu(); openBooking('Full Glam & Glow Combo Package (R890)')"
+        >
+          Book Now
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="pill-tag">Unisex Salon &amp; Spa Menu • Durban North</span>
+        <h1>Hair, Facial, Nail &amp; Massage Services</h1>
+        <p class="lead-text">
+          Tap a category below to browse treatments, or choose a head-to-toe pamper package.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filterable Service Cards -->
+    <section>
+      <div class="container">
+        <div class="filter-tabs">
+          <button type="button" class="tab-btn active" onclick="filterServices('all', this)">All Services</button>
+          <button type="button" class="tab-btn" onclick="filterServices('hair', this)">Haircuts &amp; Hair Care</button>
+          <button type="button" class="tab-btn" onclick="filterServices('facial', this)">Facials, Waxing &amp; Threading</button>
+          <button type="button" class="tab-btn" onclick="filterServices('nails', this)">Manis &amp; Pedis</button>
+          <button type="button" class="tab-btn" onclick="filterServices('massage', this)">Massage</button>
+        </div>
+
+        <div class="grid-3">
+          <!-- Hair 1 -->
+          <article class="service-card" data-category="hair">
+            <img
+              src="gallery/service-haircut.jpg"
+              alt="Precision Haircut and Blow-Dry"
+            />
+            <div class="service-body">
+              <div>
+                <span class="badge">Hair Studio • 45–60 Min</span>
+                <h3>Precision Haircut &amp; Blow-Dry</h3>
+                <p>Tailored ladies' or gents' wash, precision cut, and smooth salon blow-dry finish.</p>
+              </div>
+              <div class="service-footer">
+                <span class="price">R320</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  onclick="openBooking('Precision Haircut & Blow-Dry (R320)')"
+                >
+                  Book
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hair 2 -->
+          <article class="service-card" data-category="hair">
+            <img
+              src="gallery/service-hair-treatment.jpg"
+              alt="Deep Keratin and Moisture Hair Treatment"
+            />
+            <div class="service-body">
+              <div>
+                <span class="badge">Hair Care • 60 Min</span>
+                <h3>Deep Keratin &amp; Moisture Treatment</h3>
+                <p>Restorative protein and hydration mask with steam therapy and relaxing scalp massage.</p>
+              </div>
+              <div class="service-footer">
+                <span class="price">R420</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  onclick="openBooking('Deep Keratin & Moisture Hair Treatment (R420)')"
+                >
+                  Book
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Facial & Threading 1 -->
+          <article class="service-card" data-category="facial">
+            <img
+              src="gallery/service-brows-threading.jpg"
+              alt="Eyebrow and Upper-Lip Threading or Waxing"
+            />
+            <div class="service-body">
+              <div>
+                <span class="badge">Brows &amp; Face • 25 Min</span>
+                <h3>Brow &amp; Upper-Lip Threading / Wax</h3>
+                <p>Clean, precise eyebrow shaping and upper-lip hair removal via gentle threading or sensitive wax.</p>
+              </div>
+              <div class="service-footer">
+                <span class="price">R150</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  onclick="openBooking('Eyebrow & Upper-Lip Threading / Waxing (R150)')"
+                >
+                  Book
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Facial & Threading 2 -->
+          <article class="service-card" data-category="facial">
+            <img
+              src="gallery/service-facial.jpg"
+              alt="Botanical Hydra-Glow Facial"
+            />
+            <div class="service-body">
+              <div>
+                <span class="badge">Facials • 60 Min</span>
+                <h3>Botanical Hydra-Glow Facial</h3>
+                <p>Deep pore cleanse, gentle exfoliation, steam, extractions, and nourishing mask for men and women.</p>
+              </div>
+              <div class="service-footer">
+                <span class="price">R450</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  onclick="openBooking('Botanical Hydra-Glow Facial (60 min — R450)')"
+                >
+                  Book
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Nails 1 -->
+          <article class="service-card" data-category="nails">
+            <img
+              src="gallery/service-manicure.jpg"
+              alt="Classic or Gel Manicure"
+            />
+            <div class="service-body">
+              <div>
+                <span class="badge">Hands • 45 Min</span>
+                <h3>Classic or Gel Manicure</h3>
+                <p>Nail shaping, cuticle care, hydrating hand massage, and high-shine gel or natural buff.</p>
+              </div>
+              <div class="service-footer">
+                <span class="price">R250</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  onclick="openBooking('Classic or Gel Manicure (45 min — R250)')"
+                >
+                  Book
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Nails 2 -->
+          <article class="service-card" data-category="nails">
+            <img
+              src="gallery/service-pedicure.jpg"
+              alt="Deluxe Spa Pedicure"
+            />
+            <div class="service-body">
+              <div>
+                <span class="badge">Feet • 60 Min</span>
+                <h3>Deluxe Spa Pedicure</h3>
+                <p>Warm mineral foot soak, heel smoothing, cuticle tidy, foot massage, and gel or classic polish.</p>
+              </div>
+              <div class="service-footer">
+                <span class="price">R340</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  onclick="openBooking('Deluxe Spa Pedicure (60 min — R340)')"
+                >
+                  Book
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Massage 1 -->
+          <article class="service-card" data-category="massage">
+            <img
+              src="gallery/massage-swedish.jpg"
+              alt="Swedish Full-Body Massage"
+            />
+            <div class="service-body">
+              <div>
+                <span class="badge">Massage • 60 Min</span>
+                <h3>Swedish Relaxation Massage</h3>
+                <p>Flowing full-body massage with warm aromatic oils to ease tension and restore calm.</p>
+              </div>
+              <div class="service-footer">
+                <span class="price">R480</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  onclick="openBooking('Swedish or Hot Stone Massage (60 min — R480)')"
+                >
+                  Book
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Massage 2 -->
+          <article class="service-card" data-category="massage">
+            <img
+              src="gallery/massage-hot-stone.jpg"
+              alt="Hot Stone and Deep Tissue Massage"
+            />
+            <div class="service-body">
+              <div>
+                <span class="badge">Massage • 75 Min</span>
+                <h3>Hot Stone &amp; Deep Tissue</h3>
+                <p>Heated basalt stones paired with firm pressure to target stubborn neck, shoulder, and back knots.</p>
+              </div>
+              <div class="service-footer">
+                <span class="price">R590</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  onclick="openBooking('Hot Stone & Deep Tissue Massage (75 min — R590)')"
+                >
+                  Book
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Nails Combo -->
+          <article class="service-card" data-category="nails">
+            <img
+              src="gallery/service-nail-combo.jpg"
+              alt="Gel Manicure and Deluxe Pedicure Combo"
+            />
+            <div class="service-body">
+              <div>
+                <span class="badge">Combo • 90 Min</span>
+                <h3>Gel Mani &amp; Deluxe Pedi Combo</h3>
+                <p>Complete hand and foot refresh with gel polish on both fingers and toes.</p>
+              </div>
+              <div class="service-footer">
+                <span class="price">R520</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  onclick="openBooking('Gel Manicure & Deluxe Spa Pedicure (R520)')"
+                >
+                  Book
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pamper & Salon Packages -->
+    <section id="packages" class="band-navy">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Signature Combos</span>
+          <h2>Salon &amp; Spa Packages</h2>
+          <p>Save when combining hair, facial grooming, nails, and massage in one visit.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="package-card">
+            <div>
+              <h3>Crown &amp; Brow Refresh</h3>
+              <div class="pkg-price">R790 <span>/ 2 hours</span></div>
+              <ul class="feature-list">
+                <li>Precision Haircut &amp; Blow-Dry</li>
+                <li>Deep Keratin &amp; Moisture Hair Mask</li>
+                <li>Brow &amp; Upper-Lip Threading or Wax</li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              class="btn btn-outline btn-full"
+              onclick="openBooking('Crown & Brow Refresh Package (R790)')"
+            >
+              Book Hair &amp; Brow Combo
+            </button>
+          </article>
+
+          <article class="package-card featured">
+            <span class="popular-pill">Most Popular</span>
+            <div>
+              <h3>Full Glam &amp; Glow Package</h3>
+              <div class="pkg-price">R890 <span>/ 2.5 hours</span></div>
+              <ul class="feature-list">
+                <li>Botanical Hydra-Glow Facial</li>
+                <li>Brow &amp; Upper-Lip Threading or Wax</li>
+                <li>Gel Manicure &amp; Deluxe Spa Pedicure</li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              class="btn btn-primary btn-full"
+              onclick="openBooking('Full Glam & Glow Combo Package (R890)')"
+            >
+              Book Glam &amp; Glow
+            </button>
+          </article>
+
+          <article class="package-card">
+            <div>
+              <h3>Durban North Couples Escape</h3>
+              <div class="pkg-price">R1,390 <span>/ per couple</span></div>
+              <ul class="feature-list">
+                <li>60-min Side-by-Side Full-Body Massage</li>
+                <li>30-min Express Glow Facial each</li>
+                <li>Private candlelit couples treatment suite</li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              class="btn btn-outline btn-full"
+              onclick="openBooking('Durban North Couples Spa Escape (R1,390)')"
+            >
+              Book Couples Escape
+            </button>
+          </article>
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <h3>Have a Question or Need a Custom Booking?</h3>
+            <p>Visit our enquiry page to message us directly or chat on WhatsApp.</p>
+          </div>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-primary">Go to Enquire &amp; Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Essence Massage &amp; Beauty Spa</p>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/27672901090?text=Hi!%20I%27d%20like%20to%20enquire%20about%20a%20salon%20or%20spa%20appointment."
+    target="_blank"
+    rel="noopener"
+    class="wa-float"
+  >
+    WhatsApp
+  </a>
+
+  <!-- Shared Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" onclick="handleBackdropClick(event)">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Book Appointment</h3>
+        <button type="button" class="close-btn" onclick="closeBooking()" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <form id="bookingForm" onsubmit="submitModalBooking(event)">
+          <div class="selected-box">
+            <span>Selected</span>
+            <strong id="modalTreatmentLabel">Full Glam &amp; Glow Combo Package (R890)</strong>
+          </div>
+
+          <div class="form-group">
+            <label for="treatmentSelect">Choose Service or Package</label>
+            <select id="treatmentSelect" onchange="syncTreatmentSelect()">
+              <option value="Precision Haircut & Blow-Dry (R320)">Precision Haircut &amp; Blow-Dry — R320</option>
+              <option value="Deep Keratin & Moisture Hair Treatment (R420)">Deep Keratin Hair Treatment — R420</option>
+              <option value="Eyebrow & Upper-Lip Threading / Waxing (R150)">Brow &amp; Upper-Lip Threading / Wax — R150</option>
+              <option value="Botanical Hydra-Glow Facial (60 min — R450)">Botanical Hydra-Glow Facial — R450</option>
+              <option value="Classic or Gel Manicure (45 min — R250)">Classic or Gel Manicure — R250</option>
+              <option value="Deluxe Spa Pedicure (60 min — R340)">Deluxe Spa Pedicure — R340</option>
+              <option value="Gel Manicure & Deluxe Spa Pedicure (R520)">Gel Mani &amp; Deluxe Pedi Combo — R520</option>
+              <option value="Swedish or Hot Stone Massage (60 min — R480)">Swedish Relaxation Massage — R480</option>
+              <option value="Hot Stone & Deep Tissue Massage (75 min — R590)">Hot Stone &amp; Deep Tissue — R590</option>
+              <option value="Crown & Brow Refresh Package (R790)">Crown &amp; Brow Refresh — R790</option>
+              <option value="Full Glam & Glow Combo Package (R890)" selected>Full Glam &amp; Glow Package — R890</option>
+              <option value="Durban North Couples Spa Escape (R1,390)">Couples Spa Escape — R1,390</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="clientName">Full Name</label>
+            <input type="text" id="clientName" placeholder="Your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientEmail">Email Address</label>
+            <input type="email" id="clientEmail" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientPhone">WhatsApp Number</label>
+            <input type="tel" id="clientPhone" placeholder="e.g. 067 290 1090" required />
+          </div>
+
+          <div class="form-group">
+            <label for="preferredTime">Preferred Day &amp; Time</label>
+            <input type="text" id="preferredTime" placeholder="e.g. Saturday at 10:00 AM" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientMessage">Notes (Optional)</label>
+            <textarea id="clientMessage" rows="2" placeholder="Threading vs. waxing preference, hair length, or gift voucher..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="bookingSubmitBtn">
+            Send Booking Request
+          </button>
+        </form>
+
+        <div class="success-box" id="successState">
+          <span class="success-pill">Request Sent • Ref #<span id="refCode">ES1024</span></span>
+          <h4>Thank You!</h4>
+          <p id="confirmationText"></p>
+          <a id="waConfirmBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+            Confirm via WhatsApp Too
+          </a>
+          <button type="button" class="btn btn-outline btn-full" style="margin-top: 10px;" onclick="closeBooking()">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

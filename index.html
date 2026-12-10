@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Essence Salon &amp; Spa | Unisex Hair, Beauty &amp; Massage — Durban North</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">Essence <span>Salon &amp; Spa</span></a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        onclick="toggleMenu()"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active" onclick="closeMenu()">Home</a>
+        <a href="treatments.html" onclick="closeMenu()">Services &amp; Packages</a>
+        <a href="contact.html" onclick="closeMenu()">Enquire &amp; Contact</a>
+        <button
+          type="button"
+          class="btn btn-primary btn-sm"
+          onclick="closeMenu(); openBooking('Precision Haircut & Blow-Dry (R320)')"
+        >
+          Book Now
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill-tag">★★★★★ 5.0 Google Rating (506 Reviews) • Durban North</span>
+          <h1>Unisex Hair, Beauty &amp; Massage Sanctuary</h1>
+          <p>
+            A refined health and beauty destination in Durban North welcoming women, men, and couples. From precision haircuts and nourishing hair treatments to brow threading, waxing, manicures, pedicures, facials, and restorative massage.
+          </p>
+          <div class="schedule-bar">
+            <span>Unisex Salon &amp; Spa • Open Daily • Secure Parking in Durban North</span>
+          </div>
+          <div class="hero-actions">
+            <button
+              type="button"
+              class="btn btn-primary"
+              onclick="openBooking('Precision Haircut & Blow-Dry (R320)')"
+            >
+              Book an Appointment
+            </button>
+            <a href="treatments.html" class="btn btn-outline">Explore Services &amp; Prices</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img
+            src="gallery/hero-salon.jpg"
+            alt="Luxury hair and beauty salon interior"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Salon & Spa Categories -->
+    <section class="band-navy">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Complete Head-to-Toe Care</span>
+          <h2>Everything Under One Roof</h2>
+          <p>Expert stylists, aestheticians, and massage therapists dedicated to tailored unisex grooming and relaxation.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="info-card">
+            <span class="badge">Hair Studio</span>
+            <h3>Haircuts &amp; Hair Treatments</h3>
+            <p>
+              Ladies' and gents' precision cuts, blow-dries, deep keratin &amp; moisture masks, scalp detox rituals, and styling.
+            </p>
+          </article>
+
+          <article class="info-card gold-accent-card">
+            <span class="badge">Face &amp; Brows</span>
+            <h3>Facials, Threading &amp; Waxing</h3>
+            <p>
+              Hydrating facials, gentle eyebrow and upper-lip threading or waxing, and precision brow tinting for clean definition.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <span class="badge">Hands, Feet &amp; Body</span>
+            <h3>Manis, Pedis &amp; Massage</h3>
+            <p>
+              Deluxe gel manicures and spa pedicures alongside Swedish relaxation, hot stone, and deep-tissue massage therapy.
+            </p>
+          </article>
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <h3>Browse Full Price List &amp; Pamper Packages</h3>
+            <p>Filter treatments by Hair, Facials &amp; Threading, Nails, or Massage—or book a combo package.</p>
+          </div>
+          <div class="hero-actions">
+            <a href="treatments.html" class="btn btn-primary">View Services &amp; Packages</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Reviews -->
+    <section id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">5.0 ★ Rated on Google</span>
+          <h2>Trusted by 500+ Guests in Durban North</h2>
+          <p>Consistent 5-star feedback for hygienic rooms, skilled stylists and therapists, and warm service.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="info-card">
+            <span class="stars">★★★★★</span>
+            <p class="quote">
+              "Best haircut, brow threading, and pedicure combo in Durban North. Spotless salon and super friendly staff."
+            </p>
+            <strong>— Priya N. • Google Review</strong>
+          </article>
+
+          <article class="info-card gold-accent-card">
+            <span class="stars">★★★★★</span>
+            <p class="quote">
+              "Great unisex spot—went in for a gents cut and a deep-tissue back massage and walked out feeling brand new."
+            </p>
+            <strong>— Thabo M. • Google Local Guide</strong>
+          </article>
+
+          <article class="info-card">
+            <span class="stars">★★★★★</span>
+            <p class="quote">
+              "Their hair treatment and hydrating facial left my hair and skin glowing. Easy parking and zero waiting around."
+            </p>
+            <strong>— Candice V. • Google Review</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Hours -->
+    <section id="visit" class="band-navy">
+      <div class="container">
+        <div class="grid-2">
+          <div class="info-card">
+            <span class="badge">Opening Hours</span>
+            <h3>Visit Us in Durban North</h3>
+            <div class="hours-row"><span>Monday – Friday</span><strong>08:30 – 18:00</strong></div>
+            <div class="hours-row"><span>Saturday</span><strong>08:30 – 17:00</strong></div>
+            <div class="hours-row"><span>Sunday &amp; Public Holidays</span><strong>09:00 – 15:00</strong></div>
+          </div>
+
+          <div class="info-card">
+            <span class="badge">Durban North</span>
+            <h3>Location &amp; Direct Bookings</h3>
+            <p style="margin-bottom: 18px;">
+              <strong>Area:</strong> Durban North, KwaZulu-Natal<br />
+              <strong>WhatsApp / Call:</strong> 067 290 1090<br />
+              <strong>Clientele:</strong> Unisex (Women, Men &amp; Couples)
+            </p>
+            <div class="hero-actions">
+              <button
+                type="button"
+                class="btn btn-primary"
+                onclick="openBooking('Precision Haircut & Blow-Dry (R320)')"
+              >
+                Request Appointment
+              </button>
+              <a href="contact.html" class="btn btn-outline">Send an Enquiry</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Essence Massage &amp; Beauty Spa</p>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/27672901090?text=Hi!%20I%27d%20like%20to%20enquire%20about%20a%20salon%20or%20spa%20service."
+    target="_blank"
+    rel="noopener"
+    class="wa-float"
+  >
+    WhatsApp
+  </a>
+
+  <!-- Shared Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" onclick="handleBackdropClick(event)">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Book Appointment</h3>
+        <button type="button" class="close-btn" onclick="closeBooking()" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <form id="bookingForm" onsubmit="submitModalBooking(event)">
+          <div class="selected-box">
+            <span>Selected</span>
+            <strong id="modalTreatmentLabel">Precision Haircut &amp; Blow-Dry (R320)</strong>
+          </div>
+
+          <div class="form-group">
+            <label for="treatmentSelect">Choose Service or Package</label>
+            <select id="treatmentSelect" onchange="syncTreatmentSelect()">
+              <option value="Precision Haircut & Blow-Dry (R320)" selected>Precision Haircut &amp; Blow-Dry — R320</option>
+              <option value="Deep Keratin & Moisture Hair Treatment (R420)">Deep Keratin Hair Treatment — R420</option>
+              <option value="Eyebrow & Upper-Lip Threading / Waxing (R150)">Brow &amp; Upper-Lip Threading / Wax — R150</option>
+              <option value="Botanical Hydra-Glow Facial (60 min — R450)">Botanical Hydra-Glow Facial — R450</option>
+              <option value="Gel Manicure & Deluxe Spa Pedicure (R520)">Gel Mani &amp; Spa Pedi Combo — R520</option>
+              <option value="Swedish or Hot Stone Massage (60 min — R480)">Swedish / Hot Stone Massage — R480</option>
+              <option value="Full Glam & Glow Combo Package (R890)">Full Glam &amp; Glow Package — R890</option>
+              <option value="Durban North Couples Spa Escape (R1,390)">Couples Spa Escape — R1,390</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="clientName">Full Name</label>
+            <input type="text" id="clientName" placeholder="Your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientEmail">Email Address</label>
+            <input type="email" id="clientEmail" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientPhone">WhatsApp Number</label>
+            <input type="tel" id="clientPhone" placeholder="e.g. 067 290 1090" required />
+          </div>
+
+          <div class="form-group">
+            <label for="preferredTime">Preferred Day &amp; Time</label>
+            <input type="text" id="preferredTime" placeholder="e.g. Saturday at 10:00 AM" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientMessage">Notes (Optional)</label>
+            <textarea id="clientMessage" rows="2" placeholder="Threading vs. waxing preference, hair length, or gift voucher..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="bookingSubmitBtn">
+            Send Booking Request
+          </button>
+        </form>
+
+        <div class="success-box" id="successState">
+          <span class="success-pill">Request Sent • Ref #<span id="refCode">ES1024</span></span>
+          <h4>Thank You!</h4>
+          <p id="confirmationText"></p>
+          <a id="waConfirmBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+            Confirm via WhatsApp Too
+          </a>
+          <button type="button" class="btn btn-outline btn-full" style="margin-top: 10px;" onclick="closeBooking()">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
